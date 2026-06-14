@@ -1,0 +1,11 @@
+# Hill Climb Racing - Hand Gesture Controller
+# Python 3.11 compatible dependencies
+
+# Computer vision & webcam capture
+opencv-python>=4.8.0
+
+# Hand landmark detection (Google MediaPipe)
+mediapipe>=0.10.0
+
+# Mouse click simulation
+pyautogui>=0.9.54
